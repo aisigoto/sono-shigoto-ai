@@ -2,6 +2,24 @@
   "updated": "2026-12-04",
   "posts": [
     {
+      "id": "2128835546713890905",
+      "date": "2026-12-04",
+      "category": "market",
+      "title": "NVIDIAとCerebrasの協業と販売機会",
+      "text": "けいこの市場メモ（12/4）\n事実：NVIDIAとCerebrasは12/1、AI推論の複数年協業を発表。\n見方：GPUと制御ソフトも使われるため、NVIDIAの販売機会が広がると見ます。\n見直す条件：導入が売上に結び付かず、利益率も悪化するなら慎重に。\nhttps://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "url": "https://x.com/6Si5LZThnp5A2zk/status/2128835546713890905",
+      "image": "assets/keiko/nvidia-cerebras-2128835546713890905.png",
+      "alt": "黒縁眼鏡と長い暗色の髪のけいこが、えんじ色のタートルネックとベージュのカーディガン姿でノートを持ち、自分の腕を伸ばして撮る構図のAIイラスト。",
+      "heading": "異なるAI半導体を組み合わせる協業をどう見るか",
+      "detail": "基準日は2026年12月4日。NVIDIAが12月1日に公表したCerebrasとの複数年の協業発表を確認しました。初期設計ではNVIDIA GB300 NVL72が入力処理、Cerebras CS-3がトークン生成を担い、NVIDIA Dynamoが両方を制御する構成です。販売機会が広がるという見方は、異なる半導体を組み合わせてもNVIDIAのGPUとソフトウェアが使われる設計に基づく、けいこの編集上の推論です。利益増や株価上昇を確認したものではありません。今後の導入が売上に結び付かず、利益率も悪化する場合は慎重に見直します。発表にある年内のクラウド提供は会社の予定で、今回、一般提供の完了を別途確認したものではありません。性能に関する説明も会社側の主張であり、当サイトの実測ではありません。画像は新規生成した自撮り風AIイラストで、実在の訪問や取引を示すものではありません。",
+      "sources": [
+        {
+          "label": "NVIDIA公式発表（2026-12-01発表、12-04確認）",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        }
+      ]
+    },
+    {
       "id": "2128833229696422129",
       "date": "2026-12-04",
       "category": "daily",

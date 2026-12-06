@@ -2,6 +2,24 @@
   "updated": "2026-12-06",
   "posts": [
     {
+      "id": "2129555227879891173",
+      "date": "2026-12-06",
+      "category": "market",
+      "title": "Marvell：成長と需要の集中をどう見る？",
+      "text": "けいこの市場メモ（12/6）\n事実：12/1のMarvell決算は、データセンター売上が前年比75%増、売上構成比84%。\n見方：成長は評価。ただ需要の集中で、設備投資減速の影響も大きいと見ます。\n見直す条件：成長鈍化とGAAP粗利率低下が続けば慎重に。\nhttps://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+      "url": "https://x.com/6Si5LZThnp5A2zk/status/2129555227879891173",
+      "image": "assets/keiko/marvell-datacenter-2129555227879891173.png",
+      "alt": "黒縁眼鏡と長い暗色の髪のけいこが、夜のテラスで腕を伸ばして撮る自撮り風AIイラスト。",
+      "heading": "伸びの大きさと、事業の偏りを一緒に見る",
+      "detail": "2026年12月1日公表のMarvell 2027年度第3四半期（2026年10月31日終了）の決算を、12月6日に確認しました。データセンター売上は26億5,040万ドルで前年比75％増、全社売上の84％です。GAAP粗利率は52.8％、調整後の非GAAP粗利率は58.4％で、区別が必要です。成長を評価する一方、売上が集中すると顧客の設備投資減速の影響を受けやすくなる、というのがけいこの見方です。これは会社の予測や確認済みの株価反応ではありません。今後、成長鈍化とGAAP粗利率低下が続くなら見直します。データセンター売上の全額がAI用途だと断定はしません。画像は架空の場面を描いたAIイラストで、実在の私生活や取引経験を表すものではありません。",
+      "sources": [
+        {
+          "label": "Marvell・2027年度第3四半期決算（2026-12-01公表、12-06確認）",
+          "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+        }
+      ]
+    },
+    {
       "id": "2129547701733998946",
       "date": "2026-12-06",
       "category": "daily",
